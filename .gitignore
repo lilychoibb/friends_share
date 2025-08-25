@@ -1,0 +1,67 @@
+# Java 관련
+*.class
+*.jar
+*.war
+*.ear
+
+# Gradle 관련
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+.gradle/
+**/build/
+
+# 환경 설정 관련
+*.env
+*.properties
+*.yml
+*.yaml
+!src/main/resources/application.properties
+!src/main/resources/application-*.properties
+
+# IntelliJ IDEA 관련
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# VS Code 관련
+.vscode/
+
+# OS에서 생성하는 파일
+.DS_Store
+Thumbs.db
+
+# Log 파일
+logs/
+*.log
+log/
+
+# Test Reports
+test-output/
+surefire-reports/
+
+# Docker 관련
+docker-compose.override.yml
+.dockerignore
+
+# Lombok cache
+.lombok/
+
+# Flyway 관련
+db/migration/*.sql
+
+# Xcode 관련
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+xcuserdata/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
